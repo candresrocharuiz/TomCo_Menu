@@ -107,6 +107,12 @@ a{color:inherit}
 .mila-intro .eyebrow{color:var(--brand);margin-bottom:var(--space-1)}
 .mila-name{font-family:var(--font-display);font-size:34px;line-height:1.1;color:var(--ink);margin-bottom:var(--space-2)}
 .mila-intro p:not(.eyebrow):not(.mila-name){color:var(--ink-muted);font-size:15px;margin-bottom:var(--space-3)}
+.mila-story{background:var(--lino);padding:var(--space-6) 0;scroll-margin-top:56px}
+.mila-story .wrap{display:grid;gap:var(--space-5);align-items:center}
+.mila-story .arch-frame{margin:0 auto}
+.mila-story .eyebrow{color:var(--brand);margin-bottom:var(--space-2)}
+.mila-story h2{font-size:38px;color:var(--ink);margin-bottom:var(--space-4)}
+.mila-story .story p:not(.eyebrow){color:var(--ink);margin-bottom:var(--space-3);max-width:58ch}
 .house .story p{margin-bottom:var(--space-3)}
 .house .story .closing{font-family:var(--font-display);font-style:italic;font-size:24px;color:var(--brand);margin-top:var(--space-4)}
 .arch-caption{text-align:center;margin-top:var(--space-3);color:var(--ink-muted);font-size:14px}
@@ -142,6 +148,9 @@ a{color:inherit}
 .mc-track{display:flex;width:100%;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
 .mc-track::-webkit-scrollbar{display:none}
 .mc-slide{flex:0 0 100%;height:100%;scroll-snap-align:start}
+.mc-play{display:none;position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border:1px solid var(--crema);border-radius:50%;background:rgba(46,28,25,.45);cursor:pointer}
+.mc-play::after{content:"";position:absolute;left:26px;top:21px;border-style:solid;border-width:11px 0 11px 17px;border-color:transparent transparent transparent var(--crema)}
+.media-carousel.needs-tap .mc-play{display:block}
 .mc-dots{position:absolute;left:0;right:0;bottom:10px;display:flex;justify-content:center;gap:8px}
 .mc-dots button{width:8px;height:8px;padding:0;border-radius:50%;border:1px solid var(--crema);background:transparent;cursor:pointer}
 .mc-dots button[aria-current="true"]{background:var(--crema)}
@@ -244,6 +253,9 @@ a{color:inherit}
   .order .steps{grid-template-columns:repeat(3,1fr)}
   .house .wrap{grid-template-columns:1.2fr 1fr;align-items:center}
   .house h2{font-size:48px}
+  .mila-story{padding:var(--space-7) 0}
+  .mila-story .wrap{grid-template-columns:.9fr 1.1fr;gap:var(--space-6)}
+  .mila-story h2{font-size:48px}
   .footer ul{flex-direction:row;justify-content:center;gap:36px}
   .footer .sign{font-size:64px}
 }

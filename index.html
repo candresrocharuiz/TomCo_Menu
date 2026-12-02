@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Jost:wght@300..600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 
@@ -79,7 +79,7 @@
         <p class="eyebrow">Quién hornea</p>
         <p class="mila-name">Mila</p>
         <p>Pastelera y mente creativa de TOMICO. Cada postre de esta carta nace de sus manos: artesanal, sin atajos y hecho con mucho amor.</p>
-        <a class="btn-link" href="#casa">Conozca su historia</a>
+        <a class="btn-link" href="#historia">Conozca su historia</a>
       </figcaption>
     </figure>
   </div>
@@ -200,8 +200,9 @@
           <div class="card-photo media-carousel" data-carousel>
             <div class="mc-track">
               <div class="mc-slide"><img src="assets/almo_cake_foto.jpg" alt="Almo Cake individual con glaseado de bocadillo y crocante de almojábana" loading="lazy" style="object-position:50% 68%"></div>
-              <div class="mc-slide"><video src="assets/video/almo_cake.mp4" muted playsinline preload="metadata" aria-label="Almo Cake servido, con glaseado de bocadillo" style="object-position:50% 62%"></video></div>
+              <div class="mc-slide"><video src="assets/video/almo_cake.mp4" poster="assets/video/almo_cake.jpg" muted playsinline webkit-playsinline preload="metadata" aria-label="Almo Cake servido, con glaseado de bocadillo" style="object-position:50% 62%"></video></div>
             </div>
+            <button type="button" class="mc-play" aria-label="Reproducir video"></button>
             <div class="mc-dots"><button type="button" aria-label="Ver foto" aria-current="true"></button><button type="button" aria-label="Ver video"></button></div>
           </div>
           <div class="card-body">
@@ -266,8 +267,9 @@
           <div class="card-photo media-carousel" data-carousel>
             <div class="mc-track">
               <div class="mc-slide"><img src="assets/brownie_su_foto.jpg" alt="Brownie-sú entero, rodeado de soletas y cubierto de cacao" loading="lazy" style="object-position:50% 60%"></div>
-              <div class="mc-slide"><video src="assets/video/brownie_su.mp4" muted playsinline preload="metadata" aria-label="Brownie-sú: corte con espátula, cubierto de cacao"></video></div>
+              <div class="mc-slide"><video src="assets/video/brownie_su.mp4" poster="assets/video/brownie_su.jpg" muted playsinline webkit-playsinline preload="metadata" aria-label="Brownie-sú: corte con espátula, cubierto de cacao"></video></div>
             </div>
+            <button type="button" class="mc-play" aria-label="Reproducir video"></button>
             <div class="mc-dots"><button type="button" aria-label="Ver foto" aria-current="true"></button><button type="button" aria-label="Ver video"></button></div>
           </div>
           <div class="card-body">
@@ -282,8 +284,9 @@
           <div class="card-photo media-carousel" data-carousel>
             <div class="mc-track">
               <div class="mc-slide"><img src="assets/menu_postre_tres_leches_amapola_coco.jpg" alt="Tres leches de amapola y coco con merengue tostado" loading="lazy" style="object-position:50% 62%"></div>
-              <div class="mc-slide"><video src="assets/video/tres_leches_amapola_coco.mp4" muted playsinline preload="metadata" aria-label="Tres leches de amapola y coco: corte con cuchara" style="object-position:50% 62%"></video></div>
+              <div class="mc-slide"><video src="assets/video/tres_leches_amapola_coco.mp4" poster="assets/video/tres_leches_amapola_coco.jpg" muted playsinline webkit-playsinline preload="metadata" aria-label="Tres leches de amapola y coco: corte con cuchara" style="object-position:50% 62%"></video></div>
             </div>
+            <button type="button" class="mc-play" aria-label="Reproducir video"></button>
             <div class="mc-dots"><button type="button" aria-label="Ver foto" aria-current="true"></button><button type="button" aria-label="Ver video"></button></div>
           </div>
           <div class="card-body">
@@ -316,14 +319,29 @@
     </div>
   </section>
 
+  <!-- ============ SU HISTORIA ============ -->
+  <section class="mila-story" id="historia">
+    <div class="wrap">
+      <figure class="arch-frame">
+        <div class="arch"><img src="assets/mila_3.jpg" alt="Mila muele almojábana en un pilón, junto a bocadillo y queso" loading="lazy" style="object-position:50% 60%"></div>
+      </figure>
+      <div class="story">
+        <p class="eyebrow">Su historia</p>
+        <h2 class="headline">Mila, hija de panadero</h2>
+        <p>Mila creció entre hornos. Es hija de un panadero y pastelero, y pasó su infancia en medio de las panaderías y pastelerías de Bogotá, Colombia: el pan recién salido, la almojábana tibia, el buñuelo, el arequipe y el café de cada mañana.</p>
+        <p>Ese oficio de familia, que vio desde niña, es la raíz de todo lo que hace hoy. Desde Ciudad de Panamá, Mila convierte esa memoria bogotana en pastelería de autor: recetas de casa, contadas con técnica y con calma.</p>
+        <p>Por eso en <span style="letter-spacing:.16em">TOMICO</span> todo es artesanal y hecho con mucho amor, como lo aprendió a ver desde pequeña.</p>
+      </div>
+    </div>
+  </section>
+
   <!-- ============ LA CASA ============ -->
   <section class="house" id="casa">
     <div class="wrap">
       <div>
         <p class="eyebrow">La casa</p>
-        <h2 class="headline">Mila, la mano detrás de cada postre</h2>
+        <h2 class="headline">Así se hace en <span style="letter-spacing:.16em">TOMICO</span></h2>
         <div class="story">
-          <p><strong>Mila</strong> es la pastelera y la mente creativa de <span style="letter-spacing:.16em">TOMICO</span>. Lleva en las manos la memoria de Colombia: la almojábana, el buñuelo, el bocadillo, el arequipe y el café de las mesas de su casa. Desde Ciudad de Panamá, esa memoria se volvió pastelería de autor.</p>
           <p>Aquí todo es artesanal. Mila bate, hornea, corta y decora cada pieza a mano, una por una, sin premezclas ni atajos. Elige ingredientes honestos y se toma el tiempo que cada receta pide, porque el sabor de casa no se apura.</p>
           <p>Cada postre está hecho con mucho amor y pensado para compartir: para la sobremesa, para un regalo, para reunir a los suyos alrededor de la mesa.</p>
           <p>Con ella está <strong>Tom</strong>, y está <strong>Tomate</strong>, la mascota que inspiró el nombre de la casa. Entre los tres cuidan que cada caja llegue como si fuera para su propia mesa.</p>
@@ -355,6 +373,6 @@
     <p class="legal">© 2026 TOMICO · Ciudad de Panamá</p>
   </div>
 </footer>
-<script src="main.js"></script>
+<script src="main.js?v=4"></script>
 </body>
 </html>
