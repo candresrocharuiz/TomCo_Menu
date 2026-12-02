@@ -8,7 +8,12 @@
       if(e.isIntersecting&&map[e.target.id]){
         links.forEach(function(l){l.classList.remove('active')});
         var a=map[e.target.id];a.classList.add('active');
-        a.scrollIntoView({block:'nearest',inline:'center'});
+        // Centra la pestaña moviendo solo la barra de lado; scrollIntoView movía la página entera en el celular.
+        var bar=a.closest('ul');
+        if(bar){
+          var off=a.getBoundingClientRect().left-bar.getBoundingClientRect().left;
+          bar.scrollTo({left:bar.scrollLeft+off-(bar.clientWidth-a.offsetWidth)/2,behavior:'smooth'});
+        }
       }
     });
   },{rootMargin:'-45% 0px -50% 0px'});
